@@ -1,0 +1,10 @@
+# PyInstaller
+*.spec
+build/
+dist/
+
+# SQLite (datos locales, no deben subirse)
+*.db
+
+# Entorno virtual
+.venv/

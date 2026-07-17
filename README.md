@@ -93,6 +93,21 @@ Los campos `created_at`, `updated_at` y `deleted_at` se gestionan automáticamen
 
 - Python 3.10 o superior (por el uso de `match`/`case` en la lógica de operaciones).
 
+## 📦 Generar ejecutable (Windows)
+
+Si prefieres no correr el proyecto con Python instalado, puedes generar un `.exe` con [PyInstaller](https://pyinstaller.org/):
+
+```bash
+pip install pyinstaller
+pyinstaller --onefile --windowed --icon=favicon.ico --name=GestionUsuarios main.py
+```
+
+El ejecutable se genera en la carpeta `dist/GestionUsuarios.exe`. La primera vez que lo abras, ve a **BBDD → Conectar** para crear la base de datos.
+
+## 🏷️ Versiones
+
+Consulta la sección de [Releases](../../releases) para ver el historial de versiones publicadas.
+
 ## 📌 Notas de aprendizaje
 
 Este proyecto fue desarrollado como práctica personal para reforzar conceptos de:
